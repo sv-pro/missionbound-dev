@@ -57,8 +57,9 @@ mission approve         # you, after reading the design (human gate)
 ## Layers
 
 This is the mission layer: which work may happen in which phase, and what "done" means.
-Underneath, [ai2rules](https://ai2rules.dev/kernel/) is the execution layer that can
-make the agent's actions absent rather than refused.
+Underneath sits an execution layer that can make the agent's actions absent rather than
+refused; [missionbound-labs/labs](https://github.com/missionbound-labs/labs) shows that idea in
+small runnable labs.
 
 ## Develop
 
